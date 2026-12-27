@@ -11,3 +11,5 @@ DESCIP's code is MIT-licensed. Recipes, photos and other content have separate l
 ## Contributing
 
 Explore the README, contribution guide, security policy, roadmap and changelog in the DESCIP repository. Issues and contributions can follow its documented guidance.
+
+[README](https://github.com/Ziosteve666/DESCIP#readme) | [Installation](https://github.com/Ziosteve666/DESCIP/blob/main/INSTALLATION.md) | [Roadmap](https://github.com/Ziosteve666/DESCIP/blob/main/ROADMAP.md) | [Changelog](https://github.com/Ziosteve666/DESCIP/blob/main/CHANGELOG.md) | [Contributing](https://github.com/Ziosteve666/DESCIP/blob/main/CONTRIBUTING.md) | [Security](https://github.com/Ziosteve666/DESCIP/blob/main/SECURITY.md)
